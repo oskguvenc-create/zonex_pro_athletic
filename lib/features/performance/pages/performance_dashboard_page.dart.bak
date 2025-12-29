@@ -1,0 +1,54 @@
+﻿import 'package:flutter/material.dart';
+import '../widgets/performance_card.dart';
+import '../widgets/performance_top_bar.dart';
+import '../widgets/performance_side_bar.dart';
+
+class PerformanceDashboardPage extends StatelessWidget {
+  const PerformanceDashboardPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: const Color(0xFF020617),
+      body: Row(
+        children: [
+          const PerformanceSideBar(),
+          Expanded(
+            child: Column(
+              children: [
+                const PerformanceTopBar(),
+                Expanded(
+                  child: Padding(
+                    padding: const EdgeInsets.all(20),
+                    child: GridView.count(
+                      crossAxisCount: 4,
+                      mainAxisSpacing: 16,
+                      crossAxisSpacing: 16,
+                      childAspectRatio: 1.55,
+                      children: const [
+                        PerformanceCard(icon: Icons.water_drop, iconColor: Colors.cyan, title: 'Hydration', subtitle: 'Günlük sıvı', route: '/hydration'),
+                        PerformanceCard(icon: Icons.nightlight_round, iconColor: Colors.indigo, title: 'Sleep', subtitle: 'Uyku & kalite', route: '/sleep'),
+                        PerformanceCard(icon: Icons.restaurant, iconColor: Colors.orange, title: 'Nutrition', subtitle: 'Beslenme', route: '/nutrition'),
+                        PerformanceCard(icon: Icons.speed, iconColor: Colors.teal, title: 'RPE', subtitle: 'Algılanan yük', route: '/rpe'),
+
+                        PerformanceCard(icon: Icons.healing, iconColor: Colors.redAccent, title: 'Injury', subtitle: 'Sakatlık', route: '/injury'),
+                        PerformanceCard(icon: Icons.trending_up, iconColor: Colors.purple, title: 'Performance', subtitle: 'Fiziksel veriler', route: '/performance'),
+                        PerformanceCard(icon: Icons.check_circle, iconColor: Colors.green, title: 'Attendance', subtitle: 'Devam / Devamsızlık', route: '/attendance'),
+                        PerformanceCard(icon: Icons.assignment, iconColor: Colors.amber, title: 'Tests', subtitle: 'Testler', route: '/tests'),
+
+                        PerformanceCard(icon: Icons.person, iconColor: Colors.blue, title: 'Players', subtitle: 'Sporcu profili', route: '/players'),
+                        PerformanceCard(icon: Icons.fitness_center, iconColor: Colors.lightBlue, title: 'Exercise Library', subtitle: 'Egzersiz havuzu', route: '/exercise-library'),
+                        PerformanceCard(icon: Icons.view_week, iconColor: Colors.deepOrange, title: 'Weekly Plan', subtitle: 'Haftalık plan', route: '/weekly-plan'),
+                        PerformanceCard(icon: Icons.event, iconColor: Colors.pink, title: 'Season Plan', subtitle: 'Sezon planı', route: '/season-plan'),
+                      ],
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}

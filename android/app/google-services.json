@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "1014181010117",
+    "project_id": "zonex-pro-athletic",
+    "storage_bucket": "zonex-pro-athletic.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014181010117:android:24de3055dbc93502aaaeac",
+        "android_client_info": {
+          "package_name": "com.example.zonex_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYhT65QcQIAgMJqDYIoB5gxu2fTezrpo0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014181010117:android:e0744effd123a0d1aaaeac",
+        "android_client_info": {
+          "package_name": "com.zonex.pro.zonex_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYhT65QcQIAgMJqDYIoB5gxu2fTezrpo0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014181010117:android:71e8bd28a5fab335aaaeac",
+        "android_client_info": {
+          "package_name": "com.zonex.pro.zonex_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYhT65QcQIAgMJqDYIoB5gxu2fTezrpo0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014181010117:android:1d88aed58dff0331aaaeac",
+        "android_client_info": {
+          "package_name": "com.zonex.proathletic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYhT65QcQIAgMJqDYIoB5gxu2fTezrpo0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014181010117:android:8c3937498094af56aaaeac",
+        "android_client_info": {
+          "package_name": "com.zonexpro.athletic.zonex_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYhT65QcQIAgMJqDYIoB5gxu2fTezrpo0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
